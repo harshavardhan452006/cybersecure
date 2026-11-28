@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Elder mode scales root copy and increases touch target clarity */
+html.elder-mode {
+  font-size: 18px;
+}
+
+/* Subtle warm ember atmospheric header glow matching dark reference */
+.dark-ember-ambient {
+  background:
+    radial-gradient(ellipse 68% 36% at 52% 0%, rgba(168, 56, 18, 0.24) 0%, rgba(120, 34, 10, 0.08) 48%, transparent 78%);
+}
+
+.light-ember-ambient {
+  background:
+    radial-gradient(ellipse 68% 36% at 52% 0%, rgba(232, 74, 26, 0.08) 0%, rgba(232, 74, 26, 0.02) 48%, transparent 75%);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

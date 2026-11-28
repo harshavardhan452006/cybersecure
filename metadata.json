@@ -1,0 +1,8 @@
+{
+  "name": "CYBERSECURE AI",
+  "description": "Personal cyber-safety shield protecting everyday users from phishing, ransomware, malware, scam messages, suspicious links, and scam calls with plain-language explainable verdicts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
