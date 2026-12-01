@@ -1,7 +1,10 @@
 node_modules/
-.next/
+desktop-log-analyzer/node_modules/
+desktop-log-analyzer/dist/
+desktop-log-analyzer/src-tauri/target/
 coverage/
 .DS_Store
 *.log
 .env*
-!.env.example
+
+desktop-log-analyzer/dist-extension/

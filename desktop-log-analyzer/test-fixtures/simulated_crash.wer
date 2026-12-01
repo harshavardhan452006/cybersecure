@@ -1,0 +1,7 @@
+Version=1
+EventType=APPCRASH
+AppName=DemoDesktopClient.exe
+AppPath=C:\Users\DemoUser\AppData\Local\DemoDesktopClient\DemoDesktopClient.exe
+EventTime=134088003400000000
+Sig[3].Value=ntdll.dll
+Sig[6].Value=0xc0000005

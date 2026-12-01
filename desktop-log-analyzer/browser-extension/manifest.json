@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "CYBERSECUR Message & Email Guard",
+  "version": "1.0.0",
+  "description": "Pre-click phishing and scam protection for WhatsApp Web and Gmail connected locally to CYBERSECURE LogGuard.",
+  "icons": {
+    "32": "icons/32.png",
+    "64": "icons/64.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "https://mail.google.com/*",
+    "http://127.0.0.1:47821/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CYBERSECUR Guard",
+    "default_icon": {
+      "32": "icons/32.png",
+      "64": "icons/64.png",
+      "128": "icons/128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["shared-guard.js", "content-whatsapp.js"],
+      "css": ["content-styles.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["shared-guard.js", "content-gmail.js"],
+      "css": ["content-styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

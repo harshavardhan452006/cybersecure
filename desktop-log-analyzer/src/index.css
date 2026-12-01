@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: "Cascadia Code", "Cascadia Mono", Consolas, ui-monospace, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+html.elder-mode {
+  font-size: 18px;
+}
+
+.dark-ember-ambient {
+  background:
+    radial-gradient(ellipse 68% 36% at 52% 0%, rgba(168, 56, 18, 0.22) 0%, rgba(120, 34, 10, 0.08) 48%, transparent 78%);
+}
+
+.light-ember-ambient {
+  background:
+    radial-gradient(ellipse 68% 36% at 52% 0%, rgba(232, 74, 26, 0.08) 0%, rgba(232, 74, 26, 0.02) 48%, transparent 75%);
+}
+
+/* Native-feeling thin scrollbars matching obsidian surface */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 74, 26, 0.55);
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CYBERSECUR Guard</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div class="brand-wrap">
+          <img src="icons/32.png" alt="CyberSecur" class="brand-icon" />
+          <div>
+            <h1 class="brand-title">CYBERSECUR Guard</h1>
+            <p class="brand-sub">WhatsApp Web &amp; Gmail Pre-Click Shield</p>
+          </div>
+        </div>
+        <span id="connBadge" class="status-pill pill-off">Checking...</span>
+      </header>
+
+      <section class="card">
+        <div class="row-between">
+          <div>
+            <div class="label-strong">Extension Protection</div>
+            <div class="hint" id="guardEngineText">Desktop bridge status unknown</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="enabledToggle" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">Channel Activity</div>
+        <div class="channel-row">
+          <span>WhatsApp Web (`web.whatsapp.com`)</span>
+          <span id="waState" class="mini-pill">Standby</span>
+        </div>
+        <div class="channel-row">
+          <span>Gmail (`mail.google.com`)</span>
+          <span id="gmState" class="mini-pill">Standby</span>
+        </div>
+      </section>
+
+      <section class="card metrics-grid">
+        <div class="metric">
+          <span class="metric-label">Inspected</span>
+          <strong id="inspectedCount" class="metric-val">0</strong>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Threats</span>
+          <strong id="threatsCount" class="metric-val danger">0</strong>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Clicks Blocked</span>
+          <strong id="blockedCount" class="metric-val warn">0</strong>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="row-between">
+          <span class="section-title">Desktop Pairing Token</span>
+          <button type="button" id="refreshBtn" class="ghost-btn">Refresh</button>
+        </div>
+        <p class="hint">
+          Paste the token from CyberSecur &rarr; Sources &amp; Live Guard. Connects only to
+          <code>127.0.0.1:47821</code>.
+        </p>
+        <div class="token-row">
+          <input
+            type="password"
+            id="tokenInput"
+            placeholder="Paste pairing token..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button type="button" id="saveTokenBtn" class="primary-btn">Connect</button>
+        </div>
+        <p id="errorBox" class="error-box hidden"></p>
+        <p id="lastInspectText" class="last-inspect">Last inspection: Never</p>
+      </section>
+
+      <section class="card">
+        <div class="row-between">
+          <span class="section-title">Pipeline Diagnostics</span>
+          <button type="button" id="clearDiagBtn" class="ghost-btn">Clear</button>
+        </div>
+        <div id="diagList" class="diag-list">
+          <div class="diag-empty">No extension events recorded yet.</div>
+        </div>
+      </section>
+
+      <footer class="privacy-note">
+        Least-privilege mode: inspects only WhatsApp Web &amp; Gmail visible text/links. Never accesses cookies, passwords, or auth tokens.
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

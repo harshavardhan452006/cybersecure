@@ -1,0 +1,215 @@
+/* CYBERSECUR Pre-Click Warning & Link Protection Styles */
+
+.cs-warning-banner {
+  margin: 8px 0 10px 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #f8fafc;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  position: relative;
+  z-index: 50;
+}
+
+.cs-warning-banner.cs-danger {
+  background: linear-gradient(135deg, #7f1d1d 0%, #450a0a 100%);
+  border-color: #f87171;
+}
+
+.cs-warning-banner.cs-warn {
+  background: linear-gradient(135deg, #78350f 0%, #451a03 100%);
+  border-color: #fbbf24;
+}
+
+.cs-banner-head {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fef2f2;
+  margin-bottom: 3px;
+}
+
+.cs-warning-banner.cs-warn .cs-banner-head {
+  color: #fef3c7;
+}
+
+.cs-banner-meta {
+  font-size: 11px;
+  color: #e2e8f0;
+  opacity: 0.92;
+  margin-bottom: 4px;
+}
+
+.cs-banner-reason {
+  font-size: 12px;
+  color: #ffffff;
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+
+.cs-banner-url-warn {
+  margin-top: 6px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px dashed rgba(248, 113, 113, 0.7);
+  color: #fecaca;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.cs-flagged-link {
+  background-color: rgba(239, 68, 68, 0.16) !important;
+  border-bottom: 2px solid #ef4444 !important;
+  color: #dc2626 !important;
+  padding: 1px 4px !important;
+  border-radius: 3px !important;
+  text-decoration: line-through !important;
+  cursor: not-allowed !important;
+}
+
+.cs-inline-risk-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #b91c1c;
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.cs-inbox-row-tag {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  vertical-align: middle;
+}
+
+.cs-inbox-row-tag.cs-danger {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.cs-inbox-row-tag.cs-warn {
+  background: #d97706;
+  color: #ffffff;
+}
+
+.cs-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483640;
+  background: rgba(2, 6, 23, 0.78);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.cs-modal-card {
+  width: 100%;
+  max-width: 480px;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #ef4444;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.cs-modal-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(248, 113, 113, 0.5);
+  color: #fca5a5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.cs-modal-title {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.cs-modal-meta {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.cs-modal-url-box {
+  background: #020617;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.cs-modal-url-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #f87171;
+  margin-bottom: 4px;
+}
+
+.cs-modal-url-code {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: #e2e8f0;
+  word-break: break-all;
+  user-select: text;
+}
+
+.cs-modal-reason {
+  margin: 0 0 16px 0;
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.cs-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cs-modal-btn-primary {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 16px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cs-modal-btn-primary:hover {
+  background: #b91c1c;
+}
